@@ -1,4 +1,4 @@
-This page will contain some easily adaptable snippets to be used with the Custom CSS setting.
+This page will contain some easily adaptable, often requested snippets to be used with the Custom CSS setting.
 
 
 ### Hide tweet borders
@@ -24,3 +24,35 @@ Replace `n` by any number and `25px` by a CSS size.
 See:
 - https://developer.mozilla.org/en-US/docs/Web/CSS/:nth-child
 - https://developer.mozilla.org/en-US/docs/Web/CSS/font-size
+
+### Custom size for a specific column
+
+
+```css
+.js-column.column:nth-child(n) {
+  width: 25px;
+}
+```
+
+Replace `n` by any number and `25px` by a CSS size. 
+See:
+- https://developer.mozilla.org/en-US/docs/Web/CSS/:nth-child
+- https://developer.mozilla.org/en-US/docs/Web/CSS/width
+
+
+### Custom compose drawer size
+
+```css
+:root {
+    --custom-drawer-width: 600px; /* change this value */
+}
+
+.js-drawer.drawer {
+    width: var(--custom-drawer-width) !important;
+    left: calc(var(--custom-drawer-width) * -1) !important;
+}
+
+.js-app-content.app-content.is-open {
+    transform: translateX(var(--custom-drawer-width)) !important;
+}
+```
