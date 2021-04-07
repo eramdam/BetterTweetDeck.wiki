@@ -56,3 +56,16 @@ See:
     transform: translateX(var(--custom-drawer-width)) !important;
 }
 ```
+
+
+### Hide the emoji button
+
+```css
+#emojiButton {
+    display: none !important;
+}
+
+.js-drawer .js-compose-text {
+    width: 100% !important;
+}
+```
