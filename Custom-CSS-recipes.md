@@ -1,5 +1,7 @@
 This page will contain some easily adaptable, often requested snippets to be used with the Custom CSS setting.
 
+Got suggestions? Comment in this issue please https://github.com/eramdam/BetterTweetDeck/issues/546
+
 
 ### Hide tweet borders
 ```css
