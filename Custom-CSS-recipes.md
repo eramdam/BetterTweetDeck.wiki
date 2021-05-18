@@ -71,3 +71,19 @@ See:
     width: 100% !important;
 }
 ```
+
+### Hide tweet counters
+
+```css
+.like-count {
+    display: none;
+}
+
+.retweet-count {
+    display: none;
+}
+
+.reply-count {
+    display: none;
+}
+```
