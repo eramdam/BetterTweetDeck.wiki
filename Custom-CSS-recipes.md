@@ -103,7 +103,7 @@ See:
     width: auto !important;
 }
 
-.tweet .obj-left .tweet-avatar,
+.tweet .obj-left,
 .activity-header.has-source-avatar .avatar {
     display: none !important;
 }
