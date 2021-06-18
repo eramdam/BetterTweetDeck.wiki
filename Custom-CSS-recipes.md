@@ -87,3 +87,24 @@ See:
     display: none;
 }
 ```
+
+### Hide avatars
+
+```css
+.tweet {
+  padding-left: 6px !important;
+}
+
+.tweet-context .obj-left {
+    width: 60px !important;
+}
+
+.activity-header .item-img {
+    width: auto !important;
+}
+
+.tweet .obj-left .tweet-avatar,
+.activity-header.has-source-avatar .avatar {
+    display: none !important;
+}
+```
