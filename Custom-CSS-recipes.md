@@ -32,7 +32,7 @@ See:
 
 ```css
 .js-column.column:nth-child(n) {
-  width: 25px;
+  width: 25px !important;
 }
 ```
 
